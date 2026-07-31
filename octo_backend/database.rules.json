@@ -1,0 +1,19 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "octo_commands": {
+      ".read": true,
+      ".write": true
+    },
+    "octo_settings": {
+      ".read": true,
+      ".write": true
+    },
+    "octo_device": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}

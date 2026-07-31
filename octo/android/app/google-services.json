@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "115287956068",
+    "firebase_url": "https://octo-bff55-default-rtdb.firebaseio.com",
+    "project_id": "octo-bff55",
+    "storage_bucket": "octo-bff55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:115287956068:android:cd4283855eda027ba0dd71",
+        "android_client_info": {
+          "package_name": "com.example.birdle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3oxTUqPibsdxRfV6Lr5gGH0SQZ2EvUsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
